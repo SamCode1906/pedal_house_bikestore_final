@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PedalHouse - Productos Disponibles</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header>
+    <div class="top-bar">
+        <p>ENVÍOS GRATIS A TODO COLOMBIA - PAGOS CONTRA ENTREGA</p>
+    </div>
+    <div class="header-elegant">
+        <img src="./imgs/fondos/logo.png" class="logo-elegant" onclick="window.location.href='index.html'">
+        <div class="nav-container">
+            <nav class="nav-elegant">
+                <ul class="nav-links-elegant">
+                    <li><a href="index.html">Productos</a></li>
+                    <li><a href="bicicletas.html">Bicicletas</a></li>
+                    <li><a href="accesorios.html">Accesorios</a></li>
+                    <li><a href="carrito.html">Carrito</a></li>
+                    <li><a href="admin.html">Carrito</a></li>
+                </ul>
+                <div class="nav-icons-elegant">
+                    <div class="user-avatar" onclick="mostrarModalLogin()">👤</div>
+                    <!-- <i class="icon" onclick="mostrarCarrito()">🛒</i> -->
+                </div>
+            </nav>
+        </div>
+    </div>
+</header>
+
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" style="background-image: url(./imgs/fondos/hero-image.jpg);">
+        <h1 class="hero-text">Vive la montaña<br>Siente la velocidad<br>Domina el terreno…</h1>
+    </section>
+
+    <!-- ===== TITLE ===== -->
+    <h2 class="section-title">PRODUCTOS DISPONIBLES</h2>
+
+    <!-- ===== PRODUCT GRID ===== -->
+    <div class="products-container">
+        <article class="card-bike">
+            <img src="./imgs/bicicletas/CLIFF STAGE 3.0.webp" alt="Bicicleta Cliff Stage 3.0" />
+            <div class="info">
+                <h3>CLIFF<br>STAGE 3.0</h3>
+                <button onclick="agregarAlCarrito(1, 'CLIFF STAGE 3.0', 3667000, './imgs/bicicletas/CLIFF STAGE 3.0.webp')">COMPRAR!</button>
+            </div>
+            <p class="price">$3'667.000</p>
+        </article>
+
+        <article class="card-bike">
+            <img src="./imgs/accesorios/GUANTE GIRO JAG II.jpg" alt="Guantes" />
+            <div class="info">
+                <h3>GUANTES<br>Giro Jag II</h3>
+                <button onclick="agregarAlCarrito(10, 'GUANTES Giro Jag II', 99000, './imgs/accesorios/GUANTE GIRO JAG II.jpg')">COMPRAR!</button>
+            </div>
+            <p class="price">$99.000</p>
+        </article>
+
+        <article class="card-bike">
+            <img src="./imgs/bicicletas/ROCKET 24 HD.webp" alt="Bicicleta Rocket 24 HD" />
+            <div class="info">
+                <h3>ROCKET<br>24 HD</h3>
+                <button onclick="agregarAlCarrito(3, 'ROCKET 24 HD', 1284000, './imgs/bicicletas/ROCKET 24 HD.webp')">COMPRAR!</button>
+            </div>
+            <p class="price">$1'284.000</p>
+        </article>
+
+        <article class="card-bike">
+            <img src="./imgs/bicicletas/REVEL E-BIKE.webp" alt="Bicicleta Revel E-BIKE" />
+            <div class="info">
+                <h3>REVEL<br>E-BIKE</h3>
+                <button onclick="agregarAlCarrito(4, 'REVEL E-BIKE', 15540000, './imgs/bicicletas/REVEL E-BIKE.webp')">COMPRAR!</button>
+            </div>
+            <p class="price">$15'540.000</p>
+        </article>
+
+        <article class="card-bike">
+            <img src="./imgs/bicicletas/BICICLETA GRAVEL CLIFF CROSS.webp" alt="Bicicleta Gravel Cliff Cross" />
+            <div class="info">
+                <h3>GRAVEL<br>CLIFF CROSS</h3>
+                <button onclick="agregarAlCarrito(5, 'GRAVEL CLIFF CROSS', 3843000, './imgs/bicicletas/BICICLETA GRAVEL CLIFF CROSS.webp')">COMPRAR!</button>
+            </div>
+            <p class="price">$3'843.000</p>
+        </article>
+
+        <article class="card-bike">
+            <img src="./imgs/accesorios/GAFAS TIFOSI MOAB LT.jpg" alt="Gafas" />
+            <div class="info">
+                <h3>GAFAS<br>Tifosi Moab</h3>
+                <button onclick="agregarAlCarrito(11, 'GAFAS Tifosi Moab', 295000, './imgs/accesorios/GAFAS TIFOSI MOAB LT.jpg')">COMPRAR!</button>
+            </div>
+            <p class="price">$295.000</p>
+        </article>
+
+        <article class="card-bike">
+            <img src="./imgs/accesorios/CASCO TREK VELOCIS MIPS.jpg" alt="Casco" />
+            <div class="info">
+                <h3>CASCO<br>TREK VELOCIS</h3>
+                <button onclick="agregarAlCarrito(13, 'CASCO TREK VELOCIS', 899000, './imgs/accesorios/CASCO TREK VELOCIS MIPS.jpg')">COMPRAR!</button>
+            </div>
+            <p class="price">$899.000</p>
+        </article>
+
+        <article class="card-bike">
+            <img src="./imgs/bicicletas/TREK SLASH 9.7.webp" alt="Bicicleta Trek Slash 9.7" />
+            <div class="info">
+                <h3>TREK<br>SLASH 9.7</h3>
+                <button onclick="agregarAlCarrito(8, 'TREK SLASH 9.7', 16492500, './imgs/bicicletas/TREK SLASH 9.7.webp')">COMPRAR!</button>
+            </div>
+            <p class="price">$16'492.500</p>
+        </article>
+
+        <article class="card-bike">
+            <img src="./imgs/bicicletas/TREK SLR 9.8.webp" alt="Bicicleta Trek SLR 9.8" />
+            <div class="info">
+                <h3>TREK<br>SLR 9.8</h3>
+                <button onclick="agregarAlCarrito(9, 'TREK SLR 9.8', 20601000, './imgs/bicicletas/TREK SLR 9.8.webp')">COMPRAR!</button>
+            </div>
+            <p class="price">$20'601.000</p>
+        </article>
+    </div>
+
+    <footer>
+        <div class="footer-container">
+
+            <div class="footer-section">
+                <p>📧 info@pedalhouse.co</p>
+                <p>📞 +57 317 890 5613</p>
+                <p>📞 +57 300 356 0914</p>
+            </div>
+
+            <div class="footer-section">
+                <p>Calle 7 # 6a - 27</p>
+                <p>Medellín - Colombia</p>
+            </div>
+
+            <div class="footer-section social">
+                <p>🌐 Instagram</p>
+                <p>🌐 Facebook</p>
+                <p>🌐 WhatsApp</p>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- ===== SCRIPTS ===== -->
+    <script src="js/auth.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/modal.js"></script>
+
+</body>
+</html>

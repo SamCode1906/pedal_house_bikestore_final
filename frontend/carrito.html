@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito - PedalHouse</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <!-- HEADER (igual que tienes) -->
+    <header>
+        <div class="top-bar">
+            <p>ENVÍOS GRATIS A TODO COLOMBIA - PAGOS CONTRA ENTREGA</p>
+        </div>
+        <div class="header-elegant">
+            <img src="./imgs/fondos/logo.png" class="logo-elegant" onclick="window.location.href='index.html'">
+            <nav class="nav-elegant">
+                <ul class="nav-links-elegant">
+                    <li><a href="index.html">Productos</a></li>
+                    <li><a href="bicicletas.html">Bicicletas</a></li>
+                    <li><a href="accesorios.html">Accesorios</a></li>
+                    <li><a href="carrito.html">Carrito</a></li>
+                    <li><a href="admin.html">Carrito</a></li>
+                </ul>
+                <div class="nav-icons-elegant">
+                    <div class="user-avatar" onclick="mostrarModalLogin()">👤</div>
+                    <i class="icon" onclick="mostrarCarrito()">🛒</i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- CONTENIDO DEL CARRITO -->
+    <div class="cart-container">
+        <h1>🛒 Tu Carrito de Compras</h1>
+        
+        <div id="cart-items">
+            <!-- Los productos del carrito se cargarán aquí -->
+        </div>
+
+        <div class="cart-summary">
+            <h3>Resumen del Pedido</h3>
+            <div class="summary-item">
+                <span>Subtotal:</span>
+                <span id="subtotal">$0</span>
+            </div>
+            <div class="summary-item">
+                <span>Envío:</span>
+                <span>GRATIS</span>
+            </div>
+            <div class="summary-item total">
+                <span>Total:</span>
+                <span id="total">$0</span>
+            </div>
+            <button class="checkout-btn" onclick="procesarCompra()">FINALIZAR COMPRA</button>
+            <button class="history-btn" onclick="verHistorialCompras()" style="background: #6c757d; margin-top: 10px;">VER HISTORIAL</button>
+        </div>
+    </div>
+
+    <!-- ===== SCRIPTS ===== -->
+    <script src="js/auth.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/modal.js"></script>
+    <script src="js/checkout.js"></script> <!-- NUEVO ARCHIVO -->
+    <script src="js/app.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/products-data.js"></script>
+
+    <!-- Modal general -->
+    <div id="modal-alerta" class="modal-custom">
+        <div class="modal-content-custom">
+            <h2 id="modal-titulo"></h2>
+            <p id="modal-mensaje"></p>
+            <button id="modal-btn">Cerrar</button>
+        </div>
+    </div>
+
+    <script>
+        // Solo inicialización, sin lógica de compra
+        document.addEventListener('DOMContentLoaded', function() {
+            if (typeof cargarItemsCarrito === 'function') {
+                cargarItemsCarrito();
+            }
+            if (typeof actualizarContadorCarrito === 'function') {
+                actualizarContadorCarrito();
+            }
+        });
+    </script>
+</body>
+</html>

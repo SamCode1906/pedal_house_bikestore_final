@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel Admin - PedalHouse</title>
+    <link rel="stylesheet" href="./styles.css">
+    
+</head>
+<body>
+    <header>
+        <!-- Mismo header que tus otras páginas -->
+        <div class="top-bar">
+            <p>PANEL DE ADMINISTRACIÓN - PEDALHOUSE</p>
+        </div>
+        <div class="header-elegant">
+            <img src="./imgs/fondos/logo.png" class="logo-elegant" onclick="window.location.href='index.html'">
+            <nav class="nav-elegant">
+                <ul class="nav-links-elegant">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="admin.html">Admin</a></li>
+                    <li><a href="bicicletas.html">Bicicletas</a></li>
+                    <li><a href="accesorios.html">Accesorios</a></li>
+                </ul>
+                <div class="nav-icons-elegant">
+                    <div class="user-avatar" onclick="logout()">👤</div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <div class="admin-container">
+        <h1>👑 Panel de Administración - PedalHouse</h1>
+        
+        <!-- Estadísticas -->
+        <div class="admin-stats">
+            <div class="stat-card">
+                <h3>💰 Ventas Totales</h3>
+                <p id="total-ventas">$0</p>
+            </div>
+            <div class="stat-card">
+                <h3>📦 Total Ventas</h3>
+                <p id="total-ventas-count">0</p>
+            </div>
+            <div class="stat-card">
+                <h3>🏪 Productos</h3>
+                <p id="total-productos">0</p>
+            </div>
+            <div class="stat-card">
+                <h3>👥 Total Clientes</h3>
+                <p id="total-clientes">0</p>
+            </div>
+        </div>
+
+        <!-- Pestañas -->
+        <div class="admin-tabs">
+            <button class="tab-btn active" onclick="cambiarTab('ventas')">📊 Ventas</button>
+            <button class="tab-btn" onclick="cambiarTab('productos')">🏪 Productos</button>
+            <button class="tab-btn" onclick="cambiarTab('clientes')">👥 Clientes</button>
+        </div>
+
+        <!-- Sección de Ventas -->
+        <div id="tab-ventas" class="admin-section">
+            <h2>📊 Todas las Ventas</h2>
+            <div id="ventas-list">
+                <p>Cargando ventas...</p>
+            </div>
+        </div>
+
+        <!-- Sección de Productos -->
+        <div id="tab-productos" class="admin-section" style="display: none;">
+            <h2>
+                🏪 Gestión de Productos
+                <button class="btn-agregar" onclick="mostrarModalProducto()">+ Agregar Producto</button>
+            </h2>
+            <div id="productos-list">
+                <p>Cargando productos...</p>
+            </div>
+        </div>
+
+        <!-- Sección de Clientes -->
+        <div id="tab-clientes" class="admin-section" style="display: none;">
+            <h2>👥 Clientes Registrados</h2>
+            <div id="clientes-list">
+                <p>Cargando clientes...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal para agregar/editar productos -->
+    <div id="modal-producto" class="modal-custom">
+        <div class="modal-content-custom">
+            <h2 id="modal-producto-titulo">Agregar Producto</h2>
+            <form id="form-producto">
+                <input type="hidden" id="producto-id">
+                <input type="text" id="producto-nombre" placeholder="Nombre del producto" required>
+                <input type="number" id="producto-precio" placeholder="Precio" step="0.01" required>
+                <textarea id="producto-descripcion" placeholder="Descripción" rows="3"></textarea>
+                <input type="text" id="producto-imagen" placeholder="URL de la imagen">
+                <select id="producto-categoria" required>
+                    <option value="">Seleccionar categoría</option>
+                    <option value="Bicicletas">Bicicletas</option>
+                    <option value="Accesorios">Accesorios</option>
+                    <option value="Repuestos">Repuestos</option>
+                </select>
+                <input type="number" id="producto-stock" placeholder="Stock inicial" required>
+                <div style="display: flex; gap: 10px; margin-top: 15px;">
+                    <button type="button" onclick="ocultarModalProducto()">Cancelar</button>
+                    <button type="submit" style="background: #28a745;">Guardar Producto</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/auth.js"></script>
+    <script src="js/modal.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+</html>
